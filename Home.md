@@ -62,7 +62,7 @@ The project is developed in the following phases:
 - Collecting data from all sessions for each student
 - Collecting submission data from a specific session for a student
 - Obtaining the analysis result for a specific session for a certain student
-- Obtaining the analysis results for a session
+- Providing insights from the analysis results
 
 ## Workflows + Guidelines
 [GitHub](https://github.com/Mak1226/CodeInspector) is used for version control & development.
