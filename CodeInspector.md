@@ -1,9 +1,13 @@
 # Welcome to the [CodeInspector](https://github.com/Mak1226/CodeInspector) wiki!
 
+<!--
 ![CodeInspector](https://github.com/Mak1226/CodeInspector/assets/87255862/444fde89-a855-4709-9e71-a6d8cdea23c8)
+-->
+
+![CodeInspector](https://github.com/Mak1226/CodeInspector/assets/87255862/9420027e-384a-4c44-aae7-afe8230cf663)
 
 ## Introduction
-Welcome to **CodeInspector**, a collaborative code analysis platform, an innovative application designed to facilitate seamless interaction between instructors and students in the realm of C# programming. This platform empowers instructors to host sessions, allowing students to submit their C# code in the form of DLL files for analysis. This project is done as a part if IIT Palakkad's ***CS5617 (Sortware Engineering)*** course for the year of 2023 under the guidance of **Prof. Ramaswamy Krishnan Chittur**
+Welcome to **CodeInspector**, a collaborative code analysis platform and an innovative application designed to facilitate seamless interaction between instructors and students in the realm of C# programming. This platform empowers instructors to host sessions, allowing students to submit their C# code in the form of DLL files for analysis. This project is done as part of IIT Palakkad's ***CS5617 (Sortware Engineering)*** course for the year of 2023 under the guidance of **Prof. Ramaswamy Krishnan Chittur**
 
 ## Project Goals
 The goal of the project is to develop a fully functional code analyzer application. To achieve this, multiple teams have been formed, each tasked with creating a specific module core to the project:
@@ -14,15 +18,15 @@ The goal of the project is to develop a fully functional code analyzer applicati
 - Analyzer Team
 - Cloud Team
 
-The Project Manager oversees the above 5 teams.
+The project manager oversees the above five teams.
 
-The project is based on the *Waterfall Model* of Software Development Lifecycle(SDLC).
+The project is based on the *Waterfall Model* of the Software Development Lifecycle (SDLC).
 The project is developed in the following phases:
 
 - Writing detailed technical specifications.
 - Coding the individual modules.
 - Integrating modules.
-- Fine-tuning, testing & finalisation of code. 
+- Fine-tuning, testing, and finalisation of code.
 
 ## Key Features
 
@@ -55,7 +59,6 @@ The project is developed in the following phases:
 - Avoid goto statements
 - Avoid visible instance fields
 - High parameter count rule
-- Not implement checker
 
 ### Fuctionalities provided by Cloud Analyzer
 
@@ -65,12 +68,14 @@ The project is developed in the following phases:
 - Providing insights from the analysis results
 
 ## Workflows + Guidelines
-[GitHub](https://github.com/Mak1226/CodeInspector) is used for version control & development.
+[GitHub](https://github.com/Mak1226/CodeInspector) is used for version control and development.
 
 The Hierarchy is as follows:
 
+<!--
 ![Project_Hierarchy](https://github.com/Mak1226/CodeInspector/assets/87255862/43bb0f93-e8c8-4610-873c-41ad858ab489)
-
+-->
+![Project_Hierarchy](https://github.com/Mak1226/CodeInspector/assets/87255862/a8704d90-c5fc-4e09-9d85-e162cc23831d)
 
  - The [main repository](https://github.com/Mak1226/CodeInspector) is maintained by the **Project Manager**.
 
@@ -91,14 +96,14 @@ The Hierarchy is as follows:
  - Perform regression testing before making PRs.
 
 ### Leadership
- - Review code before accepting PRs from fellow team leads (and make final decisions).
+ - Review code before accepting PRs from fellow team leads (and making final decisions).
  - Perform end-to-end testing.
 
 ### Guidelines + Useful Links
 
-Some useful links for coding conventions, best practices, etc:
+Some useful links for coding conventions, best practises, etc:
  - [C# Coding Conventions - Microsoft](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions)
  - [Another doc on C# Conventions](https://github.com/dotnet/runtime/blob/main/docs/coding-guidelines/coding-style.md)
- - [Trace Class](https://learn.microsoft.com/en-us/dotnet/api/system.diagnostics.trace?view=net-6.0)
  - [GitHub PRs](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)
+- [MSIX Packaging Tool](https://learn.microsoft.com/en-us/windows/msix/desktop/vs-package-overview)
 
