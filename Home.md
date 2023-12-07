@@ -1,5 +1,7 @@
 # Welcome to the [CodeInspector](https://github.com/Mak1226/CodeInspector) wiki!
 
+![CodeInspector](https://github.com/Mak1226/CodeInspector/assets/87255862/444fde89-a855-4709-9e71-a6d8cdea23c8)
+
 ## Introduction
 Welcome to **CodeInspector**, a collaborative code analysis platform, an innovative application designed to facilitate seamless interaction between instructors and students in the realm of C# programming. This platform empowers instructors to host sessions, allowing students to submit their C# code in the form of DLL files for analysis. This project is done as a part if IIT Palakkad's ***CS5617 (Sortware Engineering)*** course for the year of 2023 under the guidance of **Prof. Ramaswamy Krishnan Chittur**
 
