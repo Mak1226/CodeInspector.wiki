@@ -67,9 +67,11 @@ The project is developed in the following phases:
 
 The Hierarchy is as follows:
 
-![CS5617_Project_Wiki_Hierarchy](https://imgur.com/a/visLLmV)
+![Project_Hierarchy](https://github.com/Mak1226/CodeInspector/assets/87255862/43bb0f93-e8c8-4610-873c-41ad858ab489)
+
 
  - The [main repository](https://github.com/Mak1226/CodeInspector) is maintained by the **Project Manager**.
+
  - The **Team Leads** fork the repository of the project manager.
  - The **Team Members** fork the repository of their respective team leads.
 
