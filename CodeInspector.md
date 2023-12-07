@@ -7,7 +7,7 @@
 ![CodeInspector](https://github.com/Mak1226/CodeInspector/assets/87255862/9420027e-384a-4c44-aae7-afe8230cf663)
 
 ## Introduction
-Welcome to **CodeInspector**, a collaborative code analysis platform and an innovative application designed to facilitate seamless interaction between instructors and students in the realm of C# programming. This platform empowers instructors to host sessions, allowing students to submit their C# code in the form of DLL files for analysis. This project is done as part of IIT Palakkad's ***CS5617 (Sortware Engineering)*** course for the year of 2023 under the guidance of **Prof. Ramaswamy Krishnan Chittur**
+Welcome to **CodeInspector**, a collaborative code analysis platform and an innovative application designed to facilitate seamless interaction between instructors and students in the realm of C# programming. This platform empowers instructors to host sessions, allowing students to submit their C# code in the form of DLL files for analysis. This project is done as part of IIT Palakkad's ***CS5617 (Sortware Engineering)*** course for the year of 2023 under the guidance of **[Prof. Ramaswamy Krishnan Chittur](https://github.com/chittur)**
 
 ## Project Goals
 The goal of the project is to develop a fully functional code analyzer application. To achieve this, multiple teams have been formed, each tasked with creating a specific module core to the project:
